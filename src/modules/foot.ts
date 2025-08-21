@@ -1,7 +1,7 @@
 import { PrimerPalette } from "palette";
 
 const fmt = (c: string): string => {
-  return `'${c.replace("#", "")}'`;
+  return `${c.replace("#", "")}`;
 };
 
 export default {
